@@ -1,14 +1,18 @@
+#Data importing
 library(readr)
 
 data <- read_delim("data.csv")
 
+#Data cleaning
 dim(data)
 names(data)
 summary(data)
 
+#Data Analysis
 sd(data$age)
 sd(data$streams)
 
+#Visualization
 #linear regression
 linear_model <- lm(streams ~ age, data = data)
 summary(linear_model)
