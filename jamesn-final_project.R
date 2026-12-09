@@ -12,11 +12,11 @@ summary(data)
 sd(data$age)
 sd(data$streams)
 
-#Visualization
 #linear regression
 linear_model <- lm(streams ~ age, data = data)
 summary(linear_model)
 
+#Visualization
 linear_plot <- plot(data$age, data$streams)
 print(linear_plot)
 
